@@ -1,0 +1,8 @@
+I challenge you for a race 
+This system is owned by root and there is an interesting flag in there. Can you get it for me? You can read /challenge and you can write on /tmp.
+
+ssh SSof_90@mustard.stt.rnl.tecnico.ulisboa.pt -p 25651
+password: 1NK6iYyfuI
+
+Remark1: username:passwd are available in Menu > Settings.
+Remark2: Be courteous to others and do not exhaust all the resources of the machine. Also do not forget to kill your solution as soon as you find the flag.

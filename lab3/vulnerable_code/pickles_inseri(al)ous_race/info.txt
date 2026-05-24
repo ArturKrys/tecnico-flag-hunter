@@ -1,0 +1,11 @@
+Pickles in a seri(al)ous race
+
+This is a tough challenge for A+ students.
+
+nc mustard.stt.rnl.tecnico.ulisboa.pt 25653
+
+View Hint: General Hint
+Look at the source code and Google for problems that might occur when serialisation is controlled by user.
+
+View Hint: Specific Hint
+Have you heard of pickles rce?

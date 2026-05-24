@@ -1,0 +1,9 @@
+Another jackpot
+
+Why does only the admin gets the jackpot. This is so wrong...
+
+We got our hands in part of the source code server.py
+
+http://mustard.stt.rnl.tecnico.ulisboa.pt:25652
+
+Remark: It might be useful to script your solution using Python requests.
